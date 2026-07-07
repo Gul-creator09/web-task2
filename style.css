@@ -1,0 +1,178 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* --- Section 01 --- */
+
+.logo {
+    width: 300px;
+    display: block;
+    margin: 0 auto;
+}
+
+.store-btn {
+    width: 160px;
+    margin-right: 10px;
+}
+.hero-phones {
+    width: 600px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    gap: 60px;
+}
+
+.hero-text {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 500px;
+}
+
+.hero-text h3 {
+    margin: 0;
+    margin-bottom: 5px;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero-text p {
+    margin: 0;
+    margin-bottom: 60px;
+    color: grey;
+    font-weight: 300;
+}
+.hero-text > section {
+    display: flex;
+    justify-content: center;
+}
+
+/* --- Section 02 --- */
+
+.channels {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding: 0px 40px;
+}
+
+.channels-phones {
+    width: 600px;
+}
+.channels-text h2 {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+.channels-text p {
+    font-size: 20px;
+    color: grey;
+    font-weight: 300;
+    text-align: center;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* --- Section 03 --- */
+
+.messages {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding: 0px 40px;
+}
+
+.messages-phones {
+    width: 600px;
+}
+.messages-text h2 {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+.messages-text p {
+    font-size: 20px;
+    color: grey;
+    font-weight: 300;
+    text-align: center;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* --- Section 04 --- */
+
+.future {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding: 40px;
+}
+.future-phones {
+    width: 500px;
+}
+
+.future-image {
+    position: relative;
+    width: 500px;
+}
+
+.future-vectors {
+    width: 400px;
+    margin-bottom: 20px;
+}
+.future-text {
+    text-align: center;
+}
+
+.future-text h2 {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.future-text p {
+    font-size: 20px;
+    color: grey;
+    font-weight: 300;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* --- Section 05 --- */
+
+footer {
+    text-align: center;
+    padding: 10px 40px 60px 40px;
+}
+.download-text {
+    font-size: 24px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.contact-text {
+    font-size: 18px;
+    font-weight: 400;
+    margin-top: 30px;
+}
+
+.contact-text a {
+    color: #2196F3;
+    text-decoration: none;
+}
+
+.peratude-logo {
+    width: 150px;
+    margin-top: 10px;
+}
